@@ -1,0 +1,1 @@
+- [premium_footwear_website_project](memory/user_role.md) — Jagdamb premium footwear brand website with dark design system, scroll animations, and integrated contact features
